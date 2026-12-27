@@ -1,6 +1,6 @@
 baseURL = 'https://aramakishake.github.io/tech-blog/'
 canonifyURLs = true
-languageCode = 'ja-jp'
+locale = "ja-JP"
 title = '荒巻しゃけのHomepage'
 theme = 'github-style'
 
